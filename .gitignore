@@ -1,0 +1,83 @@
+# ============================================================
+# when distress becomes information
+# public research repository
+# ============================================================
+
+# human-subjects data
+participants/
+participant-data/
+participant_key*
+participant-key*
+recruitment-tracking/
+contact-information/
+
+# interviews
+recordings/
+audio/
+raw-audio/
+transcripts/
+raw-transcripts/
+interview-data/
+
+# consent / identifying documents
+consent/
+consent-forms/
+signed-consent/
+identifiers/
+
+# private research storage
+private/
+confidential/
+secure/
+raw-data/
+sensitive/
+
+# common audio/video formats
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.flac
+*.mp4
+*.mov
+
+# transcript / subtitle exports
+*.vtt
+*.srt
+
+# temporary files
+*.tmp
+*.temp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# editor / environment files
+.vscode/
+.idea/
+.Rhistory
+.RData
+.Rproj.user/
+
+# credentials / secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# local AI / processing outputs
+ai-private/
+ai-input/
+ai-output-private/
+
+# quarto generated files
+.quarto/
+_freeze/
+
+# IMPORTANT
+# .gitignore is a safeguard, not a privacy system.
+# sensitive human-subjects material should never be stored
+# inside the repository directory in the first place.
