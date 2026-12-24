@@ -81,3 +81,12 @@ _freeze/
 # .gitignore is a safeguard, not a privacy system.
 # sensitive human-subjects material should never be stored
 # inside the repository directory in the first place.
+
+# office / research exports
+*.docx
+*.xlsx
+*.csv
+*.tsv
+
+# local quarto / rendered output
+_site/
